@@ -1,6 +1,5 @@
 ---
-title: Welcome to Quartz
+title: Humanity is being murdered
 ---
 
-This is a blank Quartz installation.
-See the [documentation](https://quartz.jzhao.xyz) for how to get started.
+Here is what I have to say...
